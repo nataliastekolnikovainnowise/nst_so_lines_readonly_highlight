@@ -1,0 +1,11 @@
+/* Подсветка ТОЛЬКО readonly полей в строках Sale Order */
+.o_field_one2many[name="order_line"] {
+    .o_list_view {
+        .o_data_row {
+            // Только ячейки с классом o_readonly_modifier
+            .o_data_cell.o_readonly_modifier {
+                background-color: #f0f0f0 !important;
+            }
+        }
+    }
+}
